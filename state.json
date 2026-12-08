@@ -1,3 +1,19 @@
 {
-  "gemeldet": {}
+  "gemeldet": {
+    "Flumserberg": {
+      "zeit": 1796761665,
+      "cm": 50,
+      "lohnenswert": false
+    },
+    "Toggenburg": {
+      "zeit": 1796761665,
+      "cm": 42,
+      "lohnenswert": true
+    },
+    "Pizol": {
+      "zeit": 1796761665,
+      "cm": 42,
+      "lohnenswert": true
+    }
+  }
 }
