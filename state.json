@@ -1,3 +1,14 @@
 {
-  "gemeldet": {}
+  "gemeldet": {
+    "Engelberg Titlis": {
+      "zeit": 1798663609,
+      "cm": 48,
+      "lohnenswert": true
+    },
+    "Flumserberg": {
+      "zeit": 1798663609,
+      "cm": 40,
+      "lohnenswert": true
+    }
+  }
 }
